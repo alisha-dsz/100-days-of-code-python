@@ -2,14 +2,14 @@
 
 This repository contains the projects I have completed while following **100 Days of Code: The Complete Python Pro Bootcamp** by **Dr. Angela Yu**.
 
-Through these hands-on projects, I am developing my skills in Python programming, object-oriented programming, GUI development, data handling, API integration, automation, HTML, CSS, web scraping, browser automation, and working with external services.
+Through these hands-on projects, I am developing my skills in Python programming, object-oriented programming, GUI development, data handling, API integration, automation, HTML, CSS, web scraping, browser automation, Flask web development, and working with external services.
 
 ---
 
 ## 📂 Projects
 
 | **Day** | **Project** | **Status** |
-|---|---|---|
+| --- | --- | --- |
 | Day 1 | Band Name Generator | ✅ Completed |
 | Day 2 | Tip Calculator | ✅ Completed |
 | Day 3 | Treasure Island | ✅ Completed |
@@ -62,15 +62,18 @@ Through these hands-on projects, I am developing my skills in Python programming
 | Day 51 | X Complaint Bot | ✅ Completed |
 | Day 52 | Instagram Follower Bot | ✅ Completed |
 | Day 53 | Data Entry Automation Capstone Project | ✅ Completed |
+| Day 54 | Python Decorators | ✅ Completed |
+| Day 55 | Flask Guess the Number Game | ✅ Completed |
+| Day 56 | Name Card Website | ✅ Completed |
 
 ---
 
 ## 📊 Progress
 
-- ✅ **Projects Completed:** 49
+- ✅ **Projects Completed:** 52
 - ⏳ **Projects Pending:** 4
-- 📅 **Current Progress:** Day 53 / 100
-- 📈 **Completed Project Percentage:** 49%
+- 📅 **Current Progress:** Day 56 / 100
+- 📈 **Completed Project Percentage:** 52%
 
 > 🚀 This repository will be continuously updated as I progress through the bootcamp.
 
@@ -89,6 +92,10 @@ Through these hands-on projects, I am developing my skills in Python programming
 - Randomization and problem-solving
 - Object-Oriented Programming (OOP)
 - Classes, objects, constructors, and methods
+- Python decorators
+- Higher-order functions
+- Wrapper functions
+- Using `*args` and `**kwargs`
 - Exception handling and debugging
 - Event-driven programming
 - Modular programming and code organization
@@ -131,6 +138,8 @@ Through these hands-on projects, I am developing my skills in Python programming
 - Font families and Google Fonts
 - Styling images and webpage layouts
 - Creating simple webpages using HTML and CSS
+- Creating reusable HTML templates for Flask applications
+- Rendering HTML pages dynamically using Flask
 
 **Projects include:**
 
@@ -138,6 +147,30 @@ Through these hands-on projects, I am developing my skills in Python programming
 - Birthday Invitation Project
 - Spanish Vocabulary Project
 - Motivational Meme Website
+- Name Card Website
+
+### 🌐 Flask and Web Development
+
+- Introduction to Flask
+- Understanding Flask as a lightweight Python web framework
+- Creating Flask applications
+- Initializing applications using `Flask(__name__)`
+- Creating routes using `@app.route()`
+- Understanding URL routing
+- Handling dynamic URL parameters
+- Returning responses from Flask routes
+- Using Python functions to handle webpage requests
+- Rendering HTML templates using `render_template()`
+- Working with the `templates` directory
+- Connecting Python backend logic with HTML frontend pages
+- Using Flask to build interactive web applications
+- Running local development servers
+- Understanding the relationship between frontend and backend development
+
+**Projects include:**
+
+- Flask Guess the Number Game
+- Name Card Website
 
 ### 🕸️ Web Scraping and Data Extraction
 
@@ -345,9 +378,11 @@ Through these hands-on projects, I am developing my skills in Python programming
 - `selenium`
 - `ytmusicapi`
 - `python-dotenv`
-- Turtle Graphics
+- `flask`
+- `turtle`
 - HTML and CSS
 - Git and GitHub
+- Google Colab
 - Google Fonts
 
 ---
@@ -414,12 +449,16 @@ Used in the Data Entry Automation Capstone Project to scrape rental property pri
 
 Used to automatically enter scraped rental property information and submit multiple form responses using Selenium WebDriver.
 
+### Flask
+
+Used to build Python-based web applications, handle URL routes, and render HTML templates.
+
 ---
 
 ## 🛠️ Technologies and Tools
 
 - **Programming:** Python
-- **Web Development:** HTML, CSS
+- **Web Development:** HTML, CSS, Flask
 - **Data Processing:** Pandas, CSV, JSON
 - **Web Scraping:** Requests, BeautifulSoup
 - **Browser Automation:** Selenium WebDriver
@@ -427,6 +466,8 @@ Used to automatically enter scraped rental property information and submit multi
 - **Game Development:** Turtle Graphics
 - **API Integration:** REST APIs, `ytmusicapi`
 - **Automation:** SMTP, Twilio, Selenium WebDriver
+- **Web Framework:** Flask
+- **Templating:** HTML Templates, Flask `render_template()`
 - **Data Storage:** Text files, CSV, JSON, Google Sheets
 - **Security:** Environment variables, `python-dotenv`, `.env`, `.gitignore`
 - **Version Control:** Git, GitHub
@@ -440,6 +481,7 @@ Used to automatically enter scraped rental property information and submit multi
 - Apply programming concepts to practical applications.
 - Improve logical thinking, debugging, and problem-solving skills.
 - Practice Object-Oriented Programming.
+- Understand Python decorators and higher-order functions.
 - Build interactive GUI applications and games.
 - Work with files, CSV, JSON, and persistent data storage.
 - Process structured data using Pandas.
@@ -451,6 +493,9 @@ Used to automatically enter scraped rental property information and submit multi
 - Track habits and exercise information using external APIs.
 - Store application data in Google Sheets.
 - Learn HTML and CSS by building simple webpages.
+- Understand Flask and Python-based web development.
+- Build web applications using routes and HTML templates.
+- Connect frontend HTML pages with Python backend logic.
 - Scrape websites and extract useful information with BeautifulSoup.
 - Automate song searches and playlist creation using YouTube Music.
 - Monitor product prices and explore automated price alerts.
